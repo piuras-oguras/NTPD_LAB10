@@ -1,0 +1,11 @@
+product_id,product_name,category,supplier
+101,Laptop,Electronics,TechMax
+102,Mouse,Electronics,CompWorld
+103,Keyboard,Electronics,CompWorld
+104,Desk,Furniture,OfficePro
+105,Chair,Furniture,OfficePro
+106,Monitor,Electronics,TechMax
+107,Printer,Electronics,PrintHouse
+108,Lamp,Furniture,OfficePro
+109,Tablet,Electronics,TechMax
+110,Sofa,Furniture,HomeStyle

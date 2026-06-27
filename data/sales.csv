@@ -1,0 +1,11 @@
+id,product_name,category,region,price,quantity
+1,Laptop,Electronics,North,4500.00,2
+2,Mouse,Electronics,South,80.00,10
+3,Keyboard,Electronics,East,150.00,5
+4,Desk,Furniture,West,900.00,1
+5,Chair,Furniture,North,650.00,4
+6,Monitor,Electronics,South,1200.00,3
+7,Printer,Electronics,East,700.00,2
+8,Lamp,Furniture,West,120.00,6
+9,Tablet,Electronics,North,2300.00,2
+10,Sofa,Furniture,South,3200.00,1
